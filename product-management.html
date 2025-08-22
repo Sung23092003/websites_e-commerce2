@@ -101,6 +101,7 @@
             border-radius: 6px;
             padding: 15px;
             border: 1px solid #e0e0e0;
+            overflow: hidden;
         }
         .form-label {
             font-weight: 500;
@@ -115,12 +116,16 @@
             background-size: 16px 12px;
         }
        
-        .header-right-btn {
-            display: flex;
-            justify-content: flex-end;
-            align-items: center;
-            float: right;
+        #btnThemThongSo{
+            background-color: rgb(25, 168, 25);
+            color: #fff;
         }
+
+        #btnThemThongSo:hover {
+            background-color: rgb(20, 140, 20);
+            color: #fff;
+        }
+
         .form-inline-custom {
             display: flex;
             align-items: center;
@@ -130,6 +135,7 @@
         .form-inline-custom .form-control {
             flex-grow: 1;
         }
+        
         .btn-bottom-group {
             border-top: 1px solid #e9ecef;
             padding: 15px;
@@ -1527,15 +1533,9 @@
                 <div class="row">
                     <div class="col-md-12">
                         <div class="card card-box">
-                            <div class="card-head d-flex justify-content-between align-items-center">
-                                <header>Thêm sản phẩm</header>
-                                <div class="header-right-btn">
-                                    <button class="btn btn-primary" id="btnThemThongSo">
-                                        Thêm phân loại chính
-                                    </button>
-                                </div>
-                                
-                            </div>
+                                       <div class="card-head">
+                                        <header>Thêm sản phẩm</header>
+                                    </div>
                             <div class="card-body">
                                 <div class="row">
                                     <div class="col-md-5">
@@ -1557,6 +1557,9 @@
                                 </div>
                             </div>
                             <div class="btn-bottom-group">
+                                    <button class="btn" id="btnThemThongSo">
+                                        Thêm phân loại chính
+                                    </button>
                                 <button class="btn btn-primary" id="btnLuuLai">Lưu lại</button>
                                 <button class="btn btn-outline-secondary" id="btnBoQua">Bỏ qua</button>
                             </div>
@@ -1686,11 +1689,11 @@
         const selectedType = typeSelect.value;
         valuesContainer.innerHTML = ""; // Xóa tất cả các input cũ
 
-        if (selectedType === "select") {
+        if (selectedType === "option" || selectedType === "select") {
             const rowClone = selectTemplate.content.cloneNode(true);
             valuesContainer.appendChild(rowClone);
             addValueBtn.style.display = "inline-block";
-        } else if (selectedType === "option" || selectedType === "checkbox") {
+        } else if ( selectedType === "checkbox") {
             const quantityClone = quantityTemplate.content.cloneNode(true);
             valuesContainer.appendChild(quantityClone);
             addValueBtn.style.display = "none";
@@ -1725,7 +1728,7 @@
             e.target.closest(".thongso-box").remove();
         }
 
-        // Tạo label dựa trên số lượng (cho radio/checkbox)
+        // Tạo label dựa trên số lượng 
         if (e.target.classList.contains("generate-labels-btn")) {
             const parent = e.target.closest(".thongso-box");
             const quantityInput = parent.querySelector(".quantity-input");
