@@ -1,0 +1,2100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Quản lý WEB và Phần mềm ERP</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="description" content="overview &amp; stats" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+
+
+    <!-- google font -->
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet" type="text/css" />
+    <link href="ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet" type="text/css">
+    <!-- icons -->
+    <link href="admin/public/theme/fonts/material-design-icons/material-icon.css" rel="stylesheet" type="text/css" />
+    <link href="admin/public/theme/fonts/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css" />
+    <!--bootstrap -->
+    <link href="admin/public/theme/assets/plugins/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="admin/public/theme/assets/plugins/summernote/summernote.css" rel="stylesheet">
+    <!-- morris chart -->
+    <link href="admin/public/theme/assets/plugins/morris/morris.css" rel="stylesheet" type="text/css" />
+    <!-- Material Design Lite CSS -->
+    <link rel="stylesheet" href="admin/public/theme/assets/plugins/material/material.min.css">
+    <link rel="stylesheet" href="admin/public/theme/assets/css/material_style.css">
+    <!-- animation -->
+    <link href="admin/public/theme/assets/css/pages/animate_page.css" rel="stylesheet">
+    <!-- Theme Styles -->
+    <link href="admin/public/theme/assets/css/plugins.min.css" rel="stylesheet" type="text/css" />
+    <link href="admin/public/theme/assets/css/style.css" rel="stylesheet" type="text/css" />
+    <link href="admin/public/theme/assets/css/responsive.css" rel="stylesheet" type="text/css" />
+    <link href="admin/public/theme/assets/css/theme-color.css" rel="stylesheet" type="text/css" />
+    <link href="admin/public/theme/assets/css/theme-top-bar-none.css?v=03122025033035" rel="stylesheet"
+        type="text/css" />
+    <!-- favicon -->
+    <link rel="shortcut icon" href="admin/public/theme/assets/img/Erp3Win.png" />
+
+    <!-- start js include path -->
+    <script src="admin/public/theme/assets/plugins/jquery/jquery.min.js"></script>
+    <script src="admin/public/theme/assets/plugins/popper/popper.min.js"></script>
+    <script src="admin/public/theme/assets/plugins/jquery-blockui/jquery.blockui.min.js"></script>
+    <script src="admin/public/theme/assets/plugins/jquery-slimscroll/jquery.slimscroll.min.js"></script>
+    <!-- bootstrap -->
+    <script src="admin/public/theme/assets/plugins/bootstrap/js/bootstrap.min.js"></script>
+    <script src="admin/public/theme/assets/plugins/sparkline/jquery.sparkline.min.js"></script>
+    <script src="admin/public/theme/assets/js/pages/sparkline/sparkline-data.js"></script>
+    <!-- Common js-->
+    <script src="admin/public/theme/assets/js/app.js"></script>
+    <script src="admin/public/theme/assets/js/layout.js"></script>
+    <script src="admin/public/theme/assets/js/theme-color.js"></script>
+
+
+    <script src="admin/public/assets/chart/highcharts.js"></script>
+    <script src="admin/public/assets/chart/variable-pie.js"></script>
+    <script src="admin/public/assets/chart/exporting.js"></script>
+    <script src="admin/public/assets/chart/export-data.js"></script>
+    <script src="admin/public/assets/chart/accessibility.js"></script>
+
+
+    <link rel="stylesheet" href="admin/public/assets/chosen/chosen.css" />
+    <script src="admin/public/assets/chosen/chosen.jquery.js"></script>
+    <script src="admin/public/assets/chosen/docsupport/init.js"></script>
+
+
+    <script src="admin/public/assets/validate/jquery.validate.min.js"></script>
+    <script src="admin/public/assets/validate/additional-methods.min.js"></script>
+
+
+    <!-- Thư viện hình ảnh -->
+    <link rel="stylesheet" href="ajax/libs/fancybox/3.2.5/jquery.fancybox.min.css">
+    <script src="ajax/libs/fancybox/3.2.5/jquery.fancybox.min.js"></script>
+
+
+
+    <script type="text/javascript">var BASE_URL = "admin/public/";</script>
+
+    <link rel="stylesheet" href="admin/public/css/custom.css?v=1.0" />
+</head>
+
+<body id="theme-top-bar-none"
+    class="sidemenu-closed-hidelogo page-content-white page-md header-white white-sidebar-color logo-white">
+
+    <div class="page-wrapper">
+        <!-- start header -->
+        <div class="page-header header navbar navbar-fixed-top d-lg-none">
+            <div class="page-header-inner ">
+                <!-- logo start -->
+                <div class="page-logo">
+                    <a href="admin/public">
+                        <img width="25px" src="admin/public/theme/assets/img/logo.png" alt="">
+                        <!-- <span class="logo-default">ERP 3 WIN</span> -->
+                    </a>
+                </div>
+                <!-- logo end -->
+                <ul class="nav navbar-nav navbar-left in">
+                    <li><a href="#" class="menu-toggler sidebar-toggler font-size-23"><i class="fa fa-bars"></i></a>
+                    </li>
+                </ul>
+                <ul class="nav navbar-nav navbar-left in">
+                    <!-- start full screen button -->
+                    <li><a href="javascript:;" class="fullscreen-click font-size-20"><i
+                                class="fa fa-arrows-alt"></i></a></li>
+                    <!-- end full screen button -->
+                </ul>
+                <!-- <form class="search-form-opened mt-3" action="#" method="GET">
+                    <div class="input-group">
+                        <input type="text" class="form-control" placeholder="Search..." name="query">
+                        <span class="input-group-btn search-btn">
+                            <a href="javascript:;" class="btn submit">
+                                <i class="fa fa-search fs-5"></i>
+                            </a>
+                        </span>
+                    </div>
+                </form> -->
+
+                <!-- start mobile menu -->
+                <a href="javascript:;" class="menu-toggler responsive-toggler fw-bold" data-bs-toggle="collapse"
+                    data-bs-target=".navbar-collapse">
+                    <span></span>
+                </a>
+                <!-- end mobile menu -->
+                <!-- start header menu -->
+                <div class="top-menu">
+                    <ul class="nav navbar-nav pull-right">
+
+                        <!-- start notification dropdown -->
+                        <li class="d-flex align-items-center justify-content-center">
+                            <!-- start notification dropdown -->
+                            <ul class="nav navbar-nav pull-right">
+                                <li class="dropdown px-1">
+                                    <a href="javascript:;" class="search-btn dropdown-toggle">
+                                        <i class="fa fa-search fs-5"></i>
+                                    </a>
+                                </li>
+                                <!-- <li class="dropdown px-1">
+                                    <a class="dropdown-toggle" style="padding: 16px 0 9px 0;" title="Profile"
+                                        href="user-profile.html"><i class="fa fa-user-o fs-5"></i></a>
+                                </li>
+                                <li class="dropdown px-1">
+                                    <a class="dropdown-toggle" style="padding: 16px 0 9px 0;" title="Logout"
+                                        href="admin/public/logout"><i class="fa fa-power-off fs-5"></i></a>
+                                </li>
+                                <li class="dropdown px-1">
+                                    <a class="dropdown-toggle" style="padding: 16px 0 9px 0;" title="Email" href="#"><i
+                                            class="fa fa-envelope-o fs-5"></i></a>
+                                </li> -->
+                                <li class="dropdown dropdown-extended dropdown-notification px-1"
+                                    id="header_notification_bar">
+                                    <a href="javascript:;" class="dropdown-toggle" data-bs-toggle="dropdown"
+                                        data-hover="dropdown" data-close-others="true" style="padding: 16px 0 9px 0;">
+                                        <i class="fa fa-bell-o"></i>
+                                        <span class="notify"></span>
+                                        <span class="heartbeat"></span>
+                                    </a>
+                                    <ul class="dropdown-menu pullDown">
+                                        <li class="external">
+                                            <h3><span class="bold">Notifications</span></h3>
+                                            <span class="notification-label purple-bgcolor">New 6</span>
+                                        </li>
+                                        <li>
+                                            <ul class="dropdown-menu-list small-slimscroll-style"
+                                                data-handle-color="#637283">
+                                                <li>
+                                                    <a href="javascript:;">
+                                                        <span class="time">just now</span>
+                                                        <span class="details">
+                                                            <span
+                                                                class="notification-icon circle deepPink-bgcolor box-shadow-1"><i
+                                                                    class="fa fa-check"></i></span> Congratulations!.
+                                                        </span>
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <a href="javascript:;">
+                                                        <span class="time">3 mins</span>
+                                                        <span class="details">
+                                                            <span
+                                                                class="notification-icon circle purple-bgcolor box-shadow-1"><i
+                                                                    class="fa fa-user o"></i></span>
+                                                            <b>John Micle </b>is now following you. </span>
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <a href="javascript:;">
+                                                        <span class="time">7 mins</span>
+                                                        <span class="details">
+                                                            <span
+                                                                class="notification-icon circle blue-bgcolor box-shadow-1"><i
+                                                                    class="fa fa-comments-o"></i></span>
+                                                            <b>Sneha Jogi </b>sent you a message. </span>
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <a href="javascript:;">
+                                                        <span class="time">12 mins</span>
+                                                        <span class="details">
+                                                            <span class="notification-icon circle pink box-shadow-1"><i
+                                                                    class="fa fa-heart"></i></span>
+                                                            <b>Ravi Patel </b>like your photo. </span>
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <a href="javascript:;">
+                                                        <span class="time">15 mins</span>
+                                                        <span class="details">
+                                                            <span
+                                                                class="notification-icon circle yellow box-shadow-1"><i
+                                                                    class="fa fa-warning"></i></span> Warning! </span>
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <a href="javascript:;">
+                                                        <span class="time">10 hrs</span>
+                                                        <span class="details">
+                                                            <span class="notification-icon circle red box-shadow-1"><i
+                                                                    class="fa fa-times"></i></span> Application error.
+                                                        </span>
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                            <div class="dropdown-menu-footer">
+                                                <a href="javascript:void(0)"> All notifications </a>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </li>
+                            </ul>
+                            <!-- end notification dropdown -->
+                        </li>
+                        <!-- start manage user dropdown -->
+                        <li class="dropdown dropdown-user">
+                            <a href="javascript:;" class="dropdown-toggle" data-bs-toggle="dropdown"
+                                data-hover="dropdown" data-close-others="true">
+                                <img alt="" class="img-circle " src="admin/public/theme/assets/img/dp.jpg" />
+                                Mr Quan
+                                <i class="fa-solid fa-caret-down"></i>
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-default animated jello">
+                                <li>
+                                    <a href="user-profile.html">
+                                        <i class="fa fa-user-o"></i> Profile </a>
+                                </li>
+                                <li>
+                                    <a href="admin/public/admin/role">
+                                        <i class="fa fa-cogs"></i> Settings
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="admin/public/logout">
+                                        <i class="fa fa-sign-out"></i> Log Out </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <!-- end manage user dropdown -->
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!-- end header --> <!-- start page container -->
+        <div class="page-container">
+            <!-- start sidebar menu -->
+            <!-- start sidebar menu -->
+            <div class="sidebar-container">
+                <div class="sidemenu-container navbar-collapse collapse fixed-menu">
+                    <div id="remove-scroll">
+                        <div class="d-none d-lg-flex align-items-center justify-content-center custom-menu-title">
+                            <!-- logo start -->
+                            <div class="page-logo col ps-3">
+                                <a href="admin/public">
+
+                                    <span class="logo-default">ERP 3 WIN</span>
+                                </a>
+                            </div>
+                            <!-- logo end -->
+                            <!--                            begin: action full screen-->
+                            <a href="javascript:;" class="fullscreen-click font-size-20 me-3">
+                                <i class="fa fa-arrows-alt"></i>
+                            </a>
+                            <!--                            end: action full screen-->
+                            <!--                            begin: menu sidebar toggle-->
+                            <a href="#" class="font-size-23 menu-toggler sidebar-toggler"><i class="fa fa-bars"></i></a>
+                            <!--                            end: menu sidebar toggle-->
+                        </div>
+                        <ul class="sidemenu page-header-fixed p-t-10 p-t-lg-20" data-keep-expanded="false"
+                            data-auto-scroll="true" data-slide-speed="200">
+                            <li class="sidebar-toggler-wrapper hide">
+                                <div class="sidebar-toggler">
+                                    <span></span>
+                                </div>
+                            </li>
+
+
+                            <li class="nav-item active- border-bottom mb-2">
+                                <a href="admin/public" class="nav-link nav-toggle py-3">
+                                    <i class="material-icons">dashboard</i>
+                                    <span class="title  fw-medium"><b>THỐNG KÊ & DUYỆT</b></span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <div class="tab-content" id="nav-tabContent">
+                                    <div class="tab-pane fade active show" id="nav-website" role="tabpanel"
+                                        aria-labelledby="nav-website-tab">
+                                        <ul class="sidemenu sidemenu-toggle">
+                                            <li class="nav-item">
+                                                <a href="#" class="nav-link nav-toggle disable fw-bold  pt-3 pb-1">
+                                                    <i class="fas fa-photo-video"></i>
+                                                    <span class="title">QUẢN LÝ WEBSITE</span>
+                                                </a>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="admin/public/banner" class="nav-link">
+                                                    <i class="fas fa-photo-video"></i>
+                                                    <span class="title">Quản lý Banner</span>
+                                                </a>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="admin/public/bai-viet" class="nav-link">
+                                                    <i class="fas fa-newspaper"></i>
+                                                    <span class="title">Quản lý Bài viết</span>
+                                                </a>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="#" class="nav-link nav-toggle">
+                                                    <i class="fas fa-cart-plus"></i>
+                                                    <span class="title">Quản lý Bán hàng</span>
+                                                    <span class="arrow"></span>
+                                                </a>
+                                                <ul class="sub-menu">
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/don-hang" class="nav-link">
+                                                            <span class="title">Quản lý Đơn hàng</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/san-pham" class="nav-link">
+                                                            <span class="title">Quản lý Bài sản phẩm</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/san-pham-ban-chay" class="nav-link">
+                                                            <span class="title">QL sản phẩm bán chạy</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/thuong-hieu" class="nav-link">
+                                                            <span class="title">Quản lý Thương hiệu</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/nam-san-xuat" class="nav-link">
+                                                            <span class="title">QL Năm sản xuất</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/chinh-sach" class="nav-link">
+                                                            <span class="title">Chính sách bán hàng</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/cam-ket" class="nav-link">
+                                                            <span class="title">Cam kết bán hàng</span>
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="#" class="nav-link nav-toggle">
+                                                    <i class="fa-solid fa-users-gear"></i>
+                                                    <span class="title">Hỗ trợ Khách hàng</span>
+                                                    <span class="arrow"></span>
+                                                </a>
+                                                <ul class="sub-menu">
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/khach-hang" class="nav-link">
+                                                            <span class="title">Quản lý User KH</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/cap-do-vip" class="nav-link">
+                                                            <span class="title">Quản lý cấp độ VIP</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/comment" class="nav-link">
+                                                            <span class="title">Quản lý comment</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/yeu-cau" class="nav-link">
+                                                            <span class="title">QL yêu cầu KH</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/cam-nhan" class="nav-link">
+                                                            <span class="title">Quản lý cảm nhận KH</span>
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="#" class="nav-link nav-toggle">
+                                                    <i class="fa-solid fa-building-user"></i>
+                                                    <span class="title">Quản lý Tài Nguyên</span>
+                                                    <span class="arrow"></span>
+                                                </a>
+                                                <ul class="sub-menu">
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/dich-vu" class="nav-link">
+                                                            <span class="title">Dịch vụ tiêu điểm</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/file" class="nav-link">
+                                                            <span class="title">Quản lý File</span>
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+
+
+                                            <li class="nav-item">
+                                                <a href="admin/public/albums" class="nav-link">
+                                                    <i class="fas fa-images"></i>
+                                                    <span class="title">Quản lý Albums</span>
+                                                </a>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="admin/public/menu" class="nav-link">
+                                                    <i class="fa fa-bars"></i>
+                                                    <span class="title">Quản lý Menu</span>
+                                                </a>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="admin/public/dau-trang" class="nav-link">
+                                                    <i class="fa fa-laptop-code"></i>
+                                                    <span class="title">Quản lý Đầu trang</span>
+                                                </a>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="admin/public/chan-trang" class="nav-link">
+                                                    <i class="fas fa-id-card-alt"></i>
+                                                    <span class="title">Quản lý Chân trang</span>
+                                                </a>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="admin/public/chan-trang" class="nav-link">
+                                                    <i class="fa-brands fa-square-whatsapp"></i>
+                                                    <span class="title">QL Mã & Link Chát</span>
+                                                </a>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="admin/public/gioi-thieu" class="nav-link">
+                                                    <i class="fas fa-bullhorn"></i>
+                                                    <span class="title">Giới thiệu chung</span>
+                                                </a>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="#" class="nav-link nav-toggle">
+                                                    <i class="fas fa-user-cog"></i>
+                                                    <span class="title">Quản lý User</span>
+                                                </a>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="admin/public/seo" class="nav-link">
+                                                    <i class="fa-solid fa-magnifying-glass-dollar"></i>
+                                                    <span class="title">Quản lý SEO WEB</span>
+                                                </a>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="#" class="nav-link nav-toggle">
+                                                    <i class="fa-solid fa-mobile-screen-button"></i>
+                                                    <span class="title">Quản lý APP API</span>
+                                                    <span class="arrow"></span>
+                                                </a>
+                                                <ul class="sub-menu">
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/app-menu" class="nav-link">
+                                                            <span class="title">Quản lý App menu</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/app-banner" class="nav-link">
+                                                            <span class="title">Quản lý App banner</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/de-thi" class="nav-link">
+                                                            <span class="title">Quản lý Đề thi</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/ly-thuyet" class="nav-link">
+                                                            <span class="title">Quản lý Bài lý thuyết</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/cai-dat-app" class="nav-link">
+                                                            <span class="title">Cài đặt APP API</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/ket-qua-thi" class="nav-link">
+                                                            <span class="title">Quản lý Kết quả thi</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/user-kh" class="nav-link">
+                                                            <span class="title">Quản lý User KH</span>
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="tab-pane fade" id="nav-e3w" role="tabpanel"
+                                        aria-labelledby="nav-e3w-tab">
+                                        <ul class="sidemenu sidemenu-toggle">
+                                            <li class="nav-item">
+                                                <a href="#" class="nav-link nav-toggle disable pt-3 pb-1">
+                                                    PHẦN MỀM ERP 3 WIN
+                                                </a>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="admin/public/cai-dat-trang-chu" class="nav-link">
+                                                    <i class="fas fa-laptop-house"></i>
+                                                    <span class="title">Cài đặt trang chủ WEB</span>
+                                                </a>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="admin/public/cai-dat-landing-page" class="nav-link">
+                                                    <i class="fas fa-file-word"></i>
+                                                    <span class="title">QL Landing page WEB</span>
+                                                </a>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="#" class="nav-link nav-toggle">
+                                                    <i class="fa-solid fa-users-gear"></i>
+                                                    <span class="title">Quản lý Nhân sự</span>
+                                                    <span class="arrow"></span>
+                                                </a>
+                                                <ul class="sub-menu">
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/hop-dong-huy" class="nav-link">
+                                                            <span class="title">QL Nhân sự</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/hop-dong-cho-duyet" class="nav-link">
+                                                            <span class="title">QL Bảng lương</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/hop-dong-da-duyet" class="nav-link">
+                                                            <span class="title">Chấm công tính lương</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/hop-dong-da-duyet" class="nav-link">
+                                                            <span class="title">Cài đặt CCTL</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/hop-dong-da-duyet" class="nav-link">
+                                                            <span class="title">Cài đặt Phòng ban</span>
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="#" class="nav-link nav-toggle">
+                                                    <i class="fa-solid fa-file-pen"></i>
+                                                    <span class="title">Quản lý Hợp đồng</span>
+                                                    <span class="arrow"></span>
+                                                </a>
+                                                <ul class="sub-menu">
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/hop-dong-huy" class="nav-link">
+                                                            <span class="title">Hợp đồng hủy</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/hop-dong-cho-duyet" class="nav-link">
+                                                            <span class="title">Hợp đồng chờ duyệt</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/hop-dong-da-duyet" class="nav-link">
+                                                            <span class="title">Hợp đồng đã duyệt</span>
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="admin/public/kho" class="nav-link">
+                                                    <i class="fa fa-warehouse"></i>
+                                                    <span class="title">Quản lý Kho nhỏ</span>
+                                                </a>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="#" class="nav-link nav-toggle">
+                                                    <i class="fas fa-file-alt"></i>
+                                                    <span class="title">QL Phiếu, Hóa đơn</span>
+                                                    <span class="arrow"></span>
+                                                </a>
+                                                <ul class="sub-menu">
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/bao-gia" class="nav-link">
+                                                            <span class="title">Báo giá</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/bao-hanh" class="nav-link">
+                                                            <span class="title">Phiếu bảo hành</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/phieu-thu" class="nav-link">
+                                                            <span class="title">Phiếu thu</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/phieu-giao-hang" class="nav-link">
+                                                            <span class="title">Phiếu giao hàng</span>
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="admin/public/tai-san" class="nav-link">
+                                                    <i class="fa-solid fa-shield-halved"></i>
+                                                    <span class="title">Quản lý Tài sản</span>
+                                                </a>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="admin/public/cong-viec" class="nav-link color-9">
+                                                    <i class="fas fa-user-lock"></i>
+                                                    <span class="title">Quản lý Công việc</span>
+                                                </a>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="admin/public/khach-hang" class="nav-link color-9">
+                                                    <i class="fas fa-user-lock"></i>
+                                                    <span class="title">QL Khách hàng Dịch vụ</span>
+                                                </a>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="admin/public/marketing" class="nav-link color-9">
+                                                    <i class="fas fa-user-lock"></i>
+                                                    <span class="title">Quản lý Marketing</span>
+                                                </a>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a href="admin/public/ke-toan" class="nav-link color-9">
+                                                    <i class="fas fa-user-lock"></i>
+                                                    <span class="title">Quản lý Kế toán</span>
+                                                </a>
+                                            </li>
+
+                                        </ul>
+                                    </div>
+
+                                    <div class="tab-pane fade" id="nav-test" role="tabpanel"
+                                        aria-labelledby="nav-test-tab">
+                                        <ul class="sidemenu sidemenu-toggle">
+                                            <li class="nav-item">
+                                                <a href="#" class="nav-link nav-toggle disable pt-3 pb-1">
+                                                    PM ĐỀ THI & TEST
+                                                </a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a href="#" class="nav-link nav-toggle">
+                                                    <i class="fas fa-file-alt"></i>
+                                                    <span class="title">QL Phiếu, Hóa đơn</span>
+                                                    <span class="arrow"></span>
+                                                </a>
+                                                <ul class="sub-menu">
+                                                    <li class="nav-item">
+                                                        <a href="#" class="nav-link nav-toggle">
+                                                            <i class="fas fa-file-alt"></i>
+                                                            <span class="title">QL Phiếu, Hóa đơn</span>
+                                                            <span class="arrow"></span>
+                                                        </a>
+                                                        <ul class="sub-menu sub-menu-2">
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/bao-gia" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Báo giá</span>
+                                                                </a>
+                                                            </li>
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/bao-hanh" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Phiếu bảo hành</span>
+                                                                </a>
+                                                            </li>
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/phieu-thu" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Phiếu thu</span>
+                                                                </a>
+                                                            </li>
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/phieu-giao-hang" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Phiếu giao hàng</span>
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="#" class="nav-link nav-toggle">
+                                                            <i class="fas fa-file-alt"></i>
+                                                            <span class="title">QL Phiếu, Hóa đơn</span>
+                                                            <span class="arrow"></span>
+                                                        </a>
+                                                        <ul class="sub-menu  sub-menu-2">
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/bao-gia" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Báo giá</span>
+                                                                </a>
+                                                            </li>
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/bao-hanh" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Phiếu bảo hành</span>
+                                                                </a>
+                                                            </li>
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/phieu-thu" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Phiếu thu</span>
+                                                                </a>
+                                                            </li>
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/phieu-giao-hang" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Phiếu giao hàng</span>
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/phieu-thu" class="nav-link">
+                                                            <span class="title">Phiếu thu</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/phieu-giao-hang" class="nav-link">
+                                                            <span class="title">Phiếu giao hàng</span>
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="tab-pane fade" id="nav-job" role="tabpanel"
+                                        aria-labelledby="nav-job-tab">
+                                        <ul class="sidemenu sidemenu-toggle">
+                                            <li class="nav-item">
+                                                <a href="#" class="nav-link nav-toggle disable pt-3 pb-1">
+                                                    PM GIAO NHẬN VIỆC
+                                                </a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a href="#" class="nav-link nav-toggle">
+                                                    <i class="fas fa-file-alt"></i>
+                                                    <span class="title">QL Phiếu, Hóa đơn</span>
+                                                    <span class="arrow"></span>
+                                                </a>
+                                                <ul class="sub-menu">
+                                                    <li class="nav-item">
+                                                        <a href="#" class="nav-link nav-toggle">
+                                                            <i class="fas fa-file-alt"></i>
+                                                            <span class="title">QL Phiếu, Hóa đơn</span>
+                                                            <span class="arrow"></span>
+                                                        </a>
+                                                        <ul class="sub-menu sub-menu-2">
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/bao-gia" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Báo giá</span>
+                                                                </a>
+                                                            </li>
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/bao-hanh" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Phiếu bảo hành</span>
+                                                                </a>
+                                                            </li>
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/phieu-thu" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Phiếu thu</span>
+                                                                </a>
+                                                            </li>
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/phieu-giao-hang" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Phiếu giao hàng</span>
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="#" class="nav-link nav-toggle">
+                                                            <i class="fas fa-file-alt"></i>
+                                                            <span class="title">QL Phiếu, Hóa đơn</span>
+                                                            <span class="arrow"></span>
+                                                        </a>
+                                                        <ul class="sub-menu  sub-menu-2">
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/bao-gia" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Báo giá</span>
+                                                                </a>
+                                                            </li>
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/bao-hanh" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Phiếu bảo hành</span>
+                                                                </a>
+                                                            </li>
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/phieu-thu" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Phiếu thu</span>
+                                                                </a>
+                                                            </li>
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/phieu-giao-hang" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Phiếu giao hàng</span>
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/phieu-thu" class="nav-link">
+                                                            <span class="title">Phiếu thu</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/phieu-giao-hang" class="nav-link">
+                                                            <span class="title">Phiếu giao hàng</span>
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="tab-pane fade" id="nav-affiliate" role="tabpanel"
+                                        aria-labelledby="nav-affiliate-tab">
+                                        <ul class="sidemenu sidemenu-toggle">
+                                            <li class="nav-item">
+                                                <a href="#" class="nav-link nav-toggle disable pt-3 pb-1">
+                                                    TIẾP THỊ AFFILIATE
+                                                </a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a href="#" class="nav-link nav-toggle">
+                                                    <i class="fas fa-file-alt"></i>
+                                                    <span class="title">QL Phiếu, Hóa đơn</span>
+                                                    <span class="arrow"></span>
+                                                </a>
+                                                <ul class="sub-menu">
+                                                    <li class="nav-item">
+                                                        <a href="#" class="nav-link nav-toggle">
+                                                            <i class="fas fa-file-alt"></i>
+                                                            <span class="title">QL Phiếu, Hóa đơn</span>
+                                                            <span class="arrow"></span>
+                                                        </a>
+                                                        <ul class="sub-menu sub-menu-2">
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/bao-gia" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Báo giá</span>
+                                                                </a>
+                                                            </li>
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/bao-hanh" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Phiếu bảo hành</span>
+                                                                </a>
+                                                            </li>
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/phieu-thu" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Phiếu thu</span>
+                                                                </a>
+                                                            </li>
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/phieu-giao-hang" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Phiếu giao hàng</span>
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="#" class="nav-link nav-toggle">
+                                                            <i class="fas fa-file-alt"></i>
+                                                            <span class="title">QL Phiếu, Hóa đơn</span>
+                                                            <span class="arrow"></span>
+                                                        </a>
+                                                        <ul class="sub-menu  sub-menu-2">
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/bao-gia" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Báo giá</span>
+                                                                </a>
+                                                            </li>
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/bao-hanh" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Phiếu bảo hành</span>
+                                                                </a>
+                                                            </li>
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/phieu-thu" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Phiếu thu</span>
+                                                                </a>
+                                                            </li>
+                                                            <li class="nav-item">
+                                                                <a href="admin/public/phieu-giao-hang" class="nav-link">
+                                                                    <i class="fas fa-file-alt"></i>
+                                                                    <span class="title">Phiếu giao hàng</span>
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/phieu-thu" class="nav-link">
+                                                            <span class="title">Phiếu thu</span>
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item">
+                                                        <a href="admin/public/phieu-giao-hang" class="nav-link">
+                                                            <span class="title">Phiếu giao hàng</span>
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="nav-item">
+                                <a href="https://fontawesome.com/search?ic=free" target="_blank" class="nav-link">
+                                    <i class="fa-solid fa-icons"></i>
+                                    <span class="title">Danh sách Icon</span>
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <div class="pb-2 px-3">
+                                    <label for="change-themes" class="btn btn-outline-secondary w-100"
+                                        style="font-family: Roboto;">
+                                        <input class="hidden" type="checkbox" id="change-themes" />
+                                        <span id="txt-name"></span>
+                                    </label>
+                                </div>
+                            </li>
+
+                            <li class="nav-item">
+                                <a href="#" class="nav-link nav-toggle">
+                                    <i class="fas fa-users-cog"></i>
+                                    <span class="title">Cài đặt</span>
+                                    <span class="arrow"></span>
+                                </a>
+                                <ul class="sub-menu">
+                                    <li class="nav-item">
+                                        <a href="admin/public/clear-cache" class="nav-link">
+                                            <span class="title">Xóa Cache</span>
+                                        </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="admin/public/quyen" class="nav-link">
+                                            <span class="title">Quản lý quyền</span>
+                                        </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="admin/public/du-lieu" class="nav-link">
+                                            <span class="title">Quản lý dữ liệu</span>
+                                        </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="admin/public/cau-hinh" class="nav-link">
+                                            <span class="title">Thông tin cấu hình</span>
+                                        </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="#" class="nav-link nav-toggle">
+                                            <span class="title">QL ĐV Hành chính</span>
+                                            <span class="arrow"></span>
+                                        </a>
+                                        <ul class="sub-menu">
+                                            <li class="nav-item">
+                                                <a href="admin/public/tinh" class="nav-link">
+                                                    <span class="title">Tỉnh/thành</span>
+                                                </a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a href="admin/public/huyen" class="nav-link">
+                                                    <span class="title">Quận/huyện</span>
+                                                </a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a href="admin/public/xa" class="nav-link">
+                                                    <span class="title">Phường/xã</span>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="admin/public/thung-rac" class="nav-link">
+                                            <span class="title">Danh sách thùng rác</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!-- end sidebar menu -->
+            <!-- end sidebar menu -->
+            <div class="page-content-wrapper">
+                <div class="page-content">
+                    <div class="page-bar custom-page-bar">
+                        <div class="w-100 d-md-flex justify-content-between mt-2">
+                            <div class="d-none d-lg-flex align-items-center justify-content-center custom-menu-title">
+                                <!-- logo start -->
+                                <div class="page-logo col ps-3">
+                                    <a href="admin/public">
+                                        <img width="25px" src="admin/public/theme/assets/img/logo.png" alt="">
+                                        <span class="logo-default">ERP 3 WIN</span>
+                                    </a>
+                                </div>
+                                <!-- logo end -->
+                                <!--                            begin: action full screen-->
+                                <a href="javascript:;" class="fullscreen-click font-size-20 me-3">
+                                    <i class="fa fa-arrows-alt"></i>
+                                </a>
+                                <!--                            end: action full screen-->
+                                <!--                            begin: menu sidebar toggle-->
+                                <a href="#" class="font-size-23 menu-toggler sidebar-toggler"><i class="fa fa-bars"></i></a>
+                                <!--                            end: menu sidebar toggle-->
+                            </div>
+                            <nav class="">
+                                <div class="nav nav-tabs border-bottom-0 justify-content-center" id="nav-tab"
+                                    role="tablist">
+                                    <button class="border-0 nav-link d-flex align-items-center gap-1 active"
+                                        id="nav-website-tab" data-bs-toggle="tab" data-bs-target="#nav-website"
+                                        type="button" role="tab" aria-controls="nav-website" aria-selected="true">
+                                        <span class="d-flex align-items-center gap-1">
+                                            <img width="30" src="admin/public/theme/assets/img/Website.png" alt="">
+                                            WEB
+                                        </span>
+                                        <i class="check fa-solid fa-square fs-5"></i>
+                                        <i class="check checked fa-solid fa-square-check fs-5"></i>
+                                    </button>
+
+                                    <button class="border-0 nav-link d-flex align-items-center gap-1" id="nav-e3w-tab"
+                                        data-bs-toggle="tab" data-bs-target="#nav-e3w" type="button" role="tab"
+                                        aria-controls="nav-e3w" aria-selected="false">
+                                        <span class="d-flex align-items-center gap-1">
+                                            <img width="30" src="admin/public/theme/assets/img/Erp3Win.png" alt="">
+                                            ERP
+                                        </span>
+                                        <i class="check fa-solid fa-square fs-5"></i>
+                                        <i class="check checked fa-solid fa-square-check fs-5"></i>
+                                    </button>
+
+                                    <button class="border-0 nav-link d-flex align-items-center gap-1" id="nav-test-tab"
+                                        data-bs-toggle="tab" data-bs-target="#nav-test" type="button" role="tab"
+                                        aria-controls="nav-test" aria-selected="false">
+                                        <span class="d-flex align-items-center gap-1">
+                                            <img width="30" src="admin/public/theme/assets/img/Test-De-thi.png" alt="">
+                                            PM ĐỀ THI & TEST
+                                        </span>
+                                        <i class="check fa-solid fa-square fs-5"></i>
+                                        <i class="check checked fa-solid fa-square-check fs-5"></i>
+                                    </button>
+
+                                    <button class="border-0 nav-link d-flex align-items-center gap-1" id="nav-job-tab"
+                                        data-bs-toggle="tab" data-bs-target="#nav-job" type="button" role="tab"
+                                        aria-controls="nav-job" aria-selected="false">
+                                        <span class="d-flex align-items-center gap-1">
+                                            <img width="30" src="admin/public/theme/assets/img/Giao-nhan-viec.png"
+                                                alt="">
+                                            PM GIAO NHẬN VIỆC
+                                        </span>
+                                        <i class="check fa-solid fa-square fs-5"></i>
+                                        <i class="check checked fa-solid fa-square-check fs-5"></i>
+                                    </button>
+
+                                    <button class="border-0 nav-link d-flex align-items-center gap-1"
+                                        id="nav-affiliate-tab" data-bs-toggle="tab" data-bs-target="#nav-affiliate"
+                                        type="button" role="tab" aria-controls="nav-affiliate" aria-selected="false">
+                                        <span class="d-flex align-items-center gap-1">
+                                            <img width="30" src="admin/public/theme/assets/img/Affiliate.png" alt="">
+                                            TIẾP THỊ AFFILIATE
+                                        </span>
+                                        <i class="check fa-solid fa-square fs-5"></i>
+                                        <i class="check checked fa-solid fa-square-check fs-5"></i>
+                                    </button>
+
+
+                                </div>
+                            </nav>
+                            <div class="d-none d-lg-flex justify-content-end gap-2 h-100 header-nav-icon mt-1">
+                                <!-- <form class="search-form-opened h-100" action="#" method="GET">
+                                    <div class="input-group">
+                                        <input type="text" class="form-control" placeholder="Search..." name="query">
+                                        <span class="input-group-btn search-btn">
+                                            <a href="javascript:;" class="btn submit">
+                                                <i class="fa fa-search fs-5"></i>
+                                            </a>
+                                        </span>
+                                    </div>
+                                </form> -->
+
+                                <div class="page-header navbar  custom-nav-info "
+                                    style="box-shadow: none ;width: fit-content; min-height:0;background-color: transparent;">
+
+                                    <div class="top-menu">
+                                        <ul class="nav navbar-nav pull-right">
+                                            <!-- start notification dropdown -->
+                                            <li class="d-flex align-items-center justify-content-center">
+                                                <!-- start notification dropdown -->
+                                                <ul class="nav navbar-nav pull-right">
+                                                    <li class="dropdown d-flex align-items-center px-1 py-1">
+                                                        <a href="javascript:;" class="search-btn dropdown-toggle p-0 ">
+                                                            <i class="fa fa-search fs-5"></i>
+                                                        </a>
+                                                    </li>
+                                                    <!-- <li class="dropdown d-flex align-items-center px-1 py-1">
+                                                        <a class="dropdown-toggle p-0" title="Profile"
+                                                            href="user-profile.html"><i
+                                                                class="fa fa-user-o fs-5"></i></a>
+                                                    </li>
+                                                    <li class="dropdown d-flex align-items-center px-1">
+                                                        <a class="dropdown-toggle p-0" title="Logout"
+                                                            href="admin/public/logout"><i
+                                                                class="fa fa-power-off fs-5"></i></a>
+                                                    </li>
+                                                    <li class="dropdown d-flex align-items-center px-1">
+                                                        <a class="dropdown-toggle p-0" title="Email" href="#"><i
+                                                                class="fa fa-envelope-o fs-5"></i></a>
+                                                    </li> -->
+                                                    <li class="dropdown d-flex align-items-center dropdown-extended dropdown-notification  dropdown-notification-custom  px-1"
+                                                        id="header_notification_bar">
+                                                        <a href="javascript:;" class="dropdown-toggle p-0"
+                                                            data-bs-toggle="dropdown" data-hover="dropdown"
+                                                            data-close-others="true">
+                                                            <i class="fa fa-bell-o"></i>
+                                                            <span class="notify"></span>
+                                                            <span class="heartbeat"></span>
+                                                        </a>
+                                                        <ul class="dropdown-menu pullDown">
+                                                            <li class="external">
+                                                                <h3><span class="bold">Notifications</span></h3>
+                                                                <span class="notification-label purple-bgcolor">New
+                                                                    6</span>
+                                                            </li>
+                                                            <li>
+                                                                <ul class="dropdown-menu-list small-slimscroll-style"
+                                                                    data-handle-color="#637283">
+                                                                    <li>
+                                                                        <a href="javascript:;">
+                                                                            <span class="time">just now</span>
+                                                                            <span class="details">
+                                                                                <span
+                                                                                    class="notification-icon circle deepPink-bgcolor box-shadow-1"><i
+                                                                                        class="fa fa-check"></i></span>
+                                                                                Congratulations!. </span>
+                                                                        </a>
+                                                                    </li>
+                                                                    <li>
+                                                                        <a href="javascript:;">
+                                                                            <span class="time">3 mins</span>
+                                                                            <span class="details">
+                                                                                <span
+                                                                                    class="notification-icon circle purple-bgcolor box-shadow-1"><i
+                                                                                        class="fa fa-user o"></i></span>
+                                                                                <b>John Micle </b>is now following you.
+                                                                            </span>
+                                                                        </a>
+                                                                    </li>
+                                                                    <li>
+                                                                        <a href="javascript:;">
+                                                                            <span class="time">7 mins</span>
+                                                                            <span class="details">
+                                                                                <span
+                                                                                    class="notification-icon circle blue-bgcolor box-shadow-1"><i
+                                                                                        class="fa fa-comments-o"></i></span>
+                                                                                <b>Sneha Jogi </b>sent you a message.
+                                                                            </span>
+                                                                        </a>
+                                                                    </li>
+                                                                    <li>
+                                                                        <a href="javascript:;">
+                                                                            <span class="time">12 mins</span>
+                                                                            <span class="details">
+                                                                                <span
+                                                                                    class="notification-icon circle pink box-shadow-1"><i
+                                                                                        class="fa fa-heart"></i></span>
+                                                                                <b>Ravi Patel </b>like your photo.
+                                                                            </span>
+                                                                        </a>
+                                                                    </li>
+                                                                    <li>
+                                                                        <a href="javascript:;">
+                                                                            <span class="time">15 mins</span>
+                                                                            <span class="details">
+                                                                                <span
+                                                                                    class="notification-icon circle yellow box-shadow-1"><i
+                                                                                        class="fa fa-warning"></i></span>
+                                                                                Warning! </span>
+                                                                        </a>
+                                                                    </li>
+                                                                    <li>
+                                                                        <a href="javascript:;">
+                                                                            <span class="time">10 hrs</span>
+                                                                            <span class="details">
+                                                                                <span
+                                                                                    class="notification-icon circle red box-shadow-1"><i
+                                                                                        class="fa fa-times"></i></span>
+                                                                                Application error. </span>
+                                                                        </a>
+                                                                    </li>
+                                                                </ul>
+                                                                <div class="dropdown-menu-footer">
+                                                                    <a href="javascript:void(0)"> All notifications </a>
+                                                                </div>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                    <!-- start manage user dropdown -->
+                                                    <li class="dropdown dropdown-user">
+                                                        <a href="javascript:;" class="dropdown-toggle"
+                                                            data-bs-toggle="dropdown" data-hover="dropdown" style="padding: 0;"
+                                                            data-close-others="true">
+                                                            <img alt="" class="img-circle "
+                                                                src="admin/public/theme/assets/img/dp.jpg" />
+                                                                Mr Quan
+                                                                <i class="fa-solid fa-caret-down"></i>
+                                                        </a>
+                                                        <ul class="dropdown-menu dropdown-menu-default animated jello">
+                                                            <li>
+                                                                <a href="user-profile.html">
+                                                                    <i class="fa fa-user-o"></i> Profile </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="admin/public/admin/role">
+                                                                    <i class="fa fa-cogs"></i> Settings
+                                                                </a>
+                                                            </li>
+
+                                                            <li>
+                                                                <a href="admin/public/logout">
+                                                                    <i class="fa fa-sign-out"></i> Log Out </a>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                </ul>
+                                                <!-- end notification dropdown -->
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="page-bar my-2">
+                        <div class="w-100 d-flex flex-wrap justify-content-between">
+                            <ol class="breadcrumb page-breadcrumb mb-1">
+                                <li>
+                                    <i class="ace-icon fa fa-home home-icon"></i>
+                                    <a href="./dashboard.html">Trang chủ</a>
+                                    <i class="fa fa-angle-right"></i>
+                                </li>
+                                <li>
+                                    <a>Quản lý Dự án</a>
+                                    <i class="fa fa-angle-right"></i>
+                                </li>
+                                <li class="active">Danh sách</li>
+                            </ol>
+                            <div>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <button type="button" class="py-1 px-2 btn btn-outline-primary">
+                                        <i class="bi bi-plus-circle me-1"></i> Thêm mới
+                                    </button>
+                                    <button type="button" class="py-1 px-2 btn btn-outline-primary">
+                                        <i class="bi bi-arrow-clockwise me-1"></i> Làm mới
+                                    </button>
+                                    <button type="button" class="py-1 px-2 btn btn-outline-primary search-btn">
+                                        <i class="bi bi-search me-1"></i> Tìm kiếm
+                                    </button>
+                                    <button type="button" class="py-1 px-2 btn btn-outline-primary">
+                                        <i class="bi bi-arrow-clockwise me-1"></i> Xóa
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="search-bar w-100">
+                        <section class="section">
+                            <div class="row">
+                                <div class="col-lg-12">
+                                    <div class="card mb-2">
+                                        <div class="card-body">
+                                            <div
+                                                class="datatable-wrapper datatable-loading no-footer sortable searchable fixed-columns">
+                                                <div class="row mt-4 mb-2">
+                                                    <!-- Từ khóa (Search Keyword) -->
+                                                    <div class="form-group mb-0 col-12 col-md-4 mb-1">
+                                                        <input type="text" class="form-control" placeholder="Từ khóa..."
+                                                            style="min-width: 200px;">
+                                                    </div>
+
+                                                    <!-- Chức vụ (Role) -->
+                                                    <div class="form-group mb-0 col-12 col-md-4 mb-1">
+                                                        <select class="form-select" style="min-width: 150px;">
+                                                            <option value="">-- Chọn chức vụ --</option>
+                                                            <option value="1">Administrator</option>
+                                                            <option value="2">Manager</option>
+                                                            <option value="3">Editor</option>
+                                                            <option value="4">User</option>
+                                                        </select>
+                                                    </div>
+
+                                                    <!-- Trạng thái (Status) -->
+                                                    <div class="form-group mb-0 col-12 col-md-4 mb-1">
+                                                        <select class="form-select" style="min-width: 150px;">
+                                                            <option value="">-- Chọn trạng thái --</option>
+                                                            <option value="1">Active</option>
+                                                            <option value="0">Inactive</option>
+                                                        </select>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="datatable-wrapper datatable-loading no-footer sortable searchable fixed-columns">
+                                                <div
+                                                    class="datatable-top d-flex align-items-center justify-content-end">
+                                                    <div class="d-flex align-items-center gap-3">
+                                                        <div class="d-flex gap-2">
+                                                            <button type="button" class="btn btn-primary"
+                                                                style="min-width: 100px;">
+                                                                <i class="bi bi-search me-1"></i> Tìm kiếm
+                                                            </button>
+                                                            <button type="button" class="btn btn-success"
+                                                                style="min-width: 100px;"
+                                                                onclick="window.location.href='/add-user.html'; return false;">
+                                                                <i class="bi bi-plus-circle me-1"></i> Thêm mới
+                                                            </button>
+                                                            <button type="button" class="btn btn-secondary"
+                                                                style="min-width: 100px;">
+                                                                <i class="bi bi-arrow-clockwise me-1"></i> Làm mới
+                                                            </button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                    </div>
+
+                    <section class="section profile">
+                        <div class="row">
+                            <div class="col-xl-4">
+
+                                <div class="card">
+                                    <div class="card-body profile-card pt-4 d-flex flex-column align-items-center">
+
+                                        <img src="admin/public/theme/assets/img/profile-img.jpg" alt="Profile"
+                                            class="rounded-circle">
+                                        <h2 class="my-0 fw-bold">Mr Quân</h2>
+                                        <h4 class="my-0">Quản lý dự án</h4>
+                                        <div class="social-links mt-2 d-flex gap-3">
+                                            <a href="#" class="twitter"><i class="fa fa-twitter"></i></a>
+                                            <a href="#" class="facebook"><i class="fa fa-facebook"></i></a>
+                                            <a href="#" class="instagram"><i class="fa fa-instagram"></i></a>
+                                            <a href="#" class="linkedin"><i class="fa fa-linkedin"></i></a>
+                                        </div>
+                                        
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div class="col-xl-8">
+
+                                <div class="card">
+                                    <div class="card-body pt-3">
+                                        <ul class="nav nav-tabs nav-tabs-bordered" role="tablist">
+
+                                            <li class="nav-item" role="presentation">
+                                                <button class="nav-link active" data-bs-toggle="tab"
+                                                    data-bs-target="#profile-overview" aria-selected="true"
+                                                    role="tab">Tổng quan</button>
+                                            </li>
+
+                                            <li class="nav-item" role="presentation">
+                                                <button class="nav-link" data-bs-toggle="tab"
+                                                    data-bs-target="#profile-edit" aria-selected="false" tabindex="-1"
+                                                    role="tab">Chỉnh sửa Hồ sơ</button>
+                                            </li>
+
+                                            <li class="nav-item" role="presentation">
+                                                <button class="nav-link" data-bs-toggle="tab"
+                                                    data-bs-target="#profile-change-password" aria-selected="false"
+                                                    tabindex="-1" role="tab">Đổi Mật khẩu</button>
+                                            </li>
+
+                                        </ul>
+                                        <div class="tab-content pt-2">
+
+                                            <div class="tab-pane fade show active profile-overview"
+                                                id="profile-overview" role="tabpanel">
+                                                <p class="small">
+                                                    Tôi tên là Mr Quản! Tôi rất vui được gặp các bạn và làm việc cùng
+                                                    với mọi người ở đây. Trước khi gia nhập công ty mình, tôi đã có kinh
+                                                    nghiệm làm việc trong lĩnh vực chuyển đổi số. Tôi đã làm việc trong
+                                                    các dự án khác nhau và có kiến thức về chuyển đổi số. Tôi tin rằng
+                                                    những kinh nghiệm này sẽ giúp tôi đóng góp vào sự thành công của đội
+                                                    ngũ chúng ta. Tôi luôn muốn học hỏi và phát triển bản thân mỗi ngày.
+                                                    Tôi tin rằng việc hợp tác với mọi người ở đây sẽ mang lại những cơ
+                                                    hội tuyệt vời để chúng ta cùng nhau đạt được những mục tiêu và thành
+                                                    công trong công việc.
+                                                </p>
+
+                                                <h4 class="card-title fw-bold">Chi tiết hồ sơ</h4>
+
+                                                <div class="row m-0">
+                                                    <div class="col-lg-3 col-md-4 label">Họ và tên</div>
+                                                    <div class="col-lg-9 col-md-8">Nguyễn Văn A</div>
+                                                </div>
+
+                                                <div class="row m-0">
+                                                    <div class="col-lg-3 col-md-4 label">Công ty</div>
+                                                    <div class="col-lg-9 col-md-8">Công ty TNHH ABC</div>
+                                                </div>
+
+                                                <div class="row m-0">
+                                                    <div class="col-lg-3 col-md-4 label">Chức vụ</div>
+                                                    <div class="col-lg-9 col-md-8">Thiết kế Web</div>
+                                                </div>
+
+                                                <div class="row m-0">
+                                                    <div class="col-lg-3 col-md-4 label">Quốc gia</div>
+                                                    <div class="col-lg-9 col-md-8">Việt Nam</div>
+                                                </div>
+
+                                                <div class="row m-0">
+                                                    <div class="col-lg-3 col-md-4 label">Địa chỉ</div>
+                                                    <div class="col-lg-9 col-md-8">Số 108, Đường Nguyễn Văn Cừ, Quận 5,
+                                                        TP. Hồ Chí Minh</div>
+                                                </div>
+
+                                                <div class="row m-0">
+                                                    <div class="col-lg-3 col-md-4 label">Số điện thoại</div>
+                                                    <div class="col-lg-9 col-md-8">(028) 1234-5678</div>
+                                                </div>
+
+                                                <div class="row m-0">
+                                                    <div class="col-lg-3 col-md-4 label">Email</div>
+                                                    <div class="col-lg-9 col-md-8">nguyen.ava@example.com</div>
+                                                </div>
+
+                                            </div>
+
+                                            <div class="tab-pane fade profile-edit pt-3" id="profile-edit"
+                                                role="tabpanel">
+
+                                                <!-- Form chỉnh sửa hồ sơ -->
+                                                <form>
+                                                    <div class="row mb-3">
+                                                        <label for="profileImage"
+                                                            class="col-md-4 col-lg-3 col-form-label">Ảnh hồ sơ</label>
+                                                        <div class="col-md-8 col-lg-9">
+                                                            <img src="assets/img/profile-img.jpg" alt="Ảnh hồ sơ">
+                                                            <div class="pt-2">
+                                                                <a href="#" class="btn btn-primary btn-sm"
+                                                                    title="Tải ảnh hồ sơ mới"><i
+                                                                        class="bi bi-upload"></i></a>
+                                                                <a href="#" class="btn btn-danger btn-sm"
+                                                                    title="Xóa ảnh hồ sơ của tôi"><i
+                                                                        class="bi bi-trash"></i></a>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="row mb-3">
+                                                        <label for="fullName"
+                                                            class="col-md-4 col-lg-3 col-form-label">Họ và tên</label>
+                                                        <div class="col-md-8 col-lg-9">
+                                                            <input name="fullName" type="text" class="form-control"
+                                                                id="fullName" value="Nguyễn Văn A">
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="row mb-3">
+                                                        <label for="about" class="col-md-4 col-lg-3 col-form-label">Về
+                                                            bản thân</label>
+                                                        <div class="col-md-8 col-lg-9">
+                                                            <textarea name="about" class="form-control" id="about"
+                                                                rows="4">Tôi tên là Mr Quản! Tôi rất vui được gặp các bạn và làm việc cùng với mọi người ở đây. Trước khi gia nhập công ty mình, tôi đã có kinh nghiệm làm việc trong lĩnh vực chuyển đổi số. Tôi đã làm việc trong các dự án khác nhau và có kiến thức về chuyển đổi số. Tôi tin rằng những kinh nghiệm này sẽ giúp tôi đóng góp vào sự thành công của đội ngũ chúng ta. Tôi luôn muốn học hỏi và phát triển bản thân mỗi ngày. Tôi tin rằng việc hợp tác với mọi người ở đây sẽ mang lại những cơ hội tuyệt vời để chúng ta cùng nhau đạt được những mục tiêu và thành công trong công việc.   
+                                          </textarea>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="row mb-3">
+                                                        <label for="company"
+                                                            class="col-md-4 col-lg-3 col-form-label">Công ty</label>
+                                                        <div class="col-md-8 col-lg-9">
+                                                            <input name="company" type="text" class="form-control"
+                                                                id="company" value="Công ty TNHH ABC">
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="row mb-3">
+                                                        <label for="Job" class="col-md-4 col-lg-3 col-form-label">Chức
+                                                            vụ</label>
+                                                        <div class="col-md-8 col-lg-9">
+                                                            <input name="job" type="text" class="form-control" id="Job"
+                                                                value="Thiết kế Web">
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="row mb-3">
+                                                        <label for="Country"
+                                                            class="col-md-4 col-lg-3 col-form-label">Quốc gia</label>
+                                                        <div class="col-md-8 col-lg-9">
+                                                            <input name="country" type="text" class="form-control"
+                                                                id="Country" value="Việt Nam">
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="row mb-3">
+                                                        <label for="Address"
+                                                            class="col-md-4 col-lg-3 col-form-label">Địa chỉ</label>
+                                                        <div class="col-md-8 col-lg-9">
+                                                            <input name="address" type="text" class="form-control"
+                                                                id="Address"
+                                                                value="Số 108, Đường Nguyễn Văn Cừ, Quận 5, TP. Hồ Chí Minh">
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="row mb-3">
+                                                        <label for="Phone" class="col-md-4 col-lg-3 col-form-label">Số
+                                                            điện thoại</label>
+                                                        <div class="col-md-8 col-lg-9">
+                                                            <input name="phone" type="text" class="form-control"
+                                                                id="Phone" value="(028) 1234-5678">
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="row mb-3">
+                                                        <label for="Email"
+                                                            class="col-md-4 col-lg-3 col-form-label">Email</label>
+                                                        <div class="col-md-8 col-lg-9">
+                                                            <input name="email" type="email" class="form-control"
+                                                                id="Email" value="nguyen.ava@example.com">
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="text-center">
+                                                        <button type="submit" class="btn btn-primary">Lưu thay
+                                                            đổi</button>
+                                                    </div>
+                                                </form><!-- Kết thúc Form chỉnh sửa hồ sơ -->
+
+                                            </div>
+
+                                            <div class="tab-pane fade pt-3" id="profile-change-password"
+                                                role="tabpanel">
+                                                <!-- Form thay đổi mật khẩu -->
+                                                <form>
+
+                                                    <div class="row mb-3">
+                                                        <label for="currentPassword"
+                                                            class="col-md-4 col-lg-3 col-form-label">Mật khẩu hiện
+                                                            tại</label>
+                                                        <div class="col-md-8 col-lg-9">
+                                                            <input name="password" type="password" class="form-control"
+                                                                id="currentPassword">
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="row mb-3">
+                                                        <label for="newPassword"
+                                                            class="col-md-4 col-lg-3 col-form-label">Mật khẩu
+                                                            mới</label>
+                                                        <div class="col-md-8 col-lg-9">
+                                                            <input name="newpassword" type="password"
+                                                                class="form-control" id="newPassword">
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="row mb-3">
+                                                        <label for="renewPassword"
+                                                            class="col-md-4 col-lg-3 col-form-label">Nhập lại mật khẩu
+                                                            mới</label>
+                                                        <div class="col-md-8 col-lg-9">
+                                                            <input name="renewpassword" type="password"
+                                                                class="form-control" id="renewPassword">
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="text-center">
+                                                        <button type="submit" class="btn btn-primary">Đổi mật
+                                                            khẩu</button>
+                                                    </div>
+                                                </form><!-- Kết thúc Form thay đổi mật khẩu -->
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- modal -->
+                    <div id="div_modal">
+                    </div>
+                    <!-- end modal -->
+
+                    <style>
+                        .chosen-container-single .chosen-single {
+                            height: 34px;
+                            padding-top: 3px;
+                        }
+
+                        .chosen-container-single .chosen-single abbr {
+                            top: 10px;
+                        }
+
+                        .chosen-container-single .chosen-single div {
+                            top: 3px;
+                        }
+
+                        .chosen-container-single .chosen-search:after {
+                            display: none;
+                        }
+
+                        #div-them-dau-muc {}
+
+                        #div-them-dau-muc table {
+                            width: 100%;
+                        }
+
+                        #div-them-dau-muc table input.checkbox {
+                            width: 16px;
+                            height: 16px;
+                            margin: 0 auto;
+                        }
+
+                        #div-them-dau-muc table tr td {
+                            padding: 8px 0;
+                            border: 0px solid #ddd;
+                        }
+
+                        #div-them-dau-muc table tr td.td-trash {
+                            text-align: center;
+                        }
+
+                        #div-them-dau-muc table tr td.td-trash i {
+                            cursor: pointer;
+                        }
+                    </style>
+
+                    <script>
+                        function checkDauMuc(e) {
+                            if ($(e).prop("checked") == true) {
+                                $(e).parent().find('.trang-thai-dau-muc').val('Đã hoàn thành');
+                            }
+                            else if ($(e).prop("checked") == false) {
+                                $(e).parent().find('.trang-thai-dau-muc').val('Đang làm');
+                            }
+                        }
+
+                        function themCongViec(id_cong_viec) {
+                            $.ajax({
+                                type: "POST", url: "admin/public/congviec/themCongViec",
+                                data: {
+                                    id_cong_viec: id_cong_viec,
+                                    _token: ''
+                                },
+                                success: function (result) {
+                                    $("#div_modal").html(result);
+                                    $("#modal-them-cong-viec").modal('show');
+                                }
+                            });
+                        }
+
+                        function loadThemDauMuc() {
+                            $("#table-them-dau-muc").append("<tr><td><input class='checkbox' type='checkbox' name='dau_muc_checked[]' onclick='checkDauMuc(this)'><input type='hidden' class='form-control trang-thai-dau-muc' name='trang_thai[]' value='Đang làm'><input type='hidden' class='form-control' name='id_dau_muc[]' value='0'></td><td><input type='text' class='form-control' name='dau_muc[]' placeholder='Nhập đầu việc chính' value=''></td><td class='td-trash' onclick='xoaDauMuc(this)'><i class='fa fa-trash'></i></td></tr>");
+                        }
+                        function xoaDauMuc(e) {
+                            $(e).parent().remove();
+                        }
+                    </script>
+
+                    <script>
+                        Highcharts.chart('chart-hieu-suat', {
+                            chart: {
+                                height: '150',
+                                type: 'bar'
+                            },
+                            title: {
+                                text: 'Biểu đồ hiệu suất làm việc'
+                            },
+                            xAxis: {
+                                categories: [
+                                ],
+                                labels: {
+                                    style: {
+                                        fontSize: '15px'
+                                    }
+                                }
+                            },
+                            yAxis: {
+                                min: 0,
+                                title: {
+                                    text: 'Tổng số công việc'
+                                }
+                            },
+                            legend: {
+                                reversed: true
+                            },
+                            plotOptions: {
+                                series: {
+                                    stacking: 'normal'
+                                }
+                            },
+                            series: [
+                                {
+                                    name: 'Đang làm',
+                                    data: [
+                                    ],
+                                    color: 'blue'
+                                }, {
+                                    name: 'Quá thời hạn',
+                                    data: [
+                                    ],
+                                    color: 'red'
+                                }, {
+                                    name: 'Đã hoàn thành',
+                                    data: [
+                                    ],
+                                    color: 'green'
+                                }, {
+                                    name: 'Không hoàn thành',
+                                    data: [
+                                    ],
+                                    color: 'grey'
+                                }
+                            ]
+                        });
+                    </script>
+                </div>
+            </div>
+            <!-- start chat sidebar -->
+            <div class="chat-sidebar-container" data-close-on-body-click="false">
+                <div class="chat-sidebar">
+                    <ul class="nav nav-tabs">
+                        <li class="nav-item">
+                            <a href="#quick_sidebar_tab_1" class="nav-link active tab-icon" data-bs-toggle="tab">Theme
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#quick_sidebar_tab_2" class="nav-link tab-icon" data-bs-toggle="tab"> Settings
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="tab-content">
+                        <div class="tab-pane chat-sidebar-settings in show active animated shake" role="tabpanel"
+                            id="quick_sidebar_tab_1">
+                            <div class="slimscroll-style">
+                                <div class="theme-light-dark">
+                                    <h6>Sidebar Theme</h6>
+                                    <button type="button" data-theme="white"
+                                        class="btn lightColor btn-outline btn-circle m-b-10 theme-button">Light
+                                        Sidebar</button>
+                                    <button type="button" data-theme="dark"
+                                        class="btn dark btn-outline btn-circle m-b-10 theme-button">Dark
+                                        Sidebar</button>
+                                </div>
+                                <div class="theme-light-dark">
+                                    <h6>Sidebar Color</h6>
+                                    <ul class="list-unstyled">
+                                        <li class="complete">
+                                            <div class="theme-color sidebar-theme">
+                                                <a href="#" data-theme="white"><span class="head"></span><span
+                                                        class="cont"></span></a>
+                                                <a href="#" data-theme="dark"><span class="head"></span><span
+                                                        class="cont"></span></a>
+                                                <a href="#" data-theme="blue"><span class="head"></span><span
+                                                        class="cont"></span></a>
+                                                <a href="#" data-theme="indigo"><span class="head"></span><span
+                                                        class="cont"></span></a>
+                                                <a href="#" data-theme="cyan"><span class="head"></span><span
+                                                        class="cont"></span></a>
+                                                <a href="#" data-theme="green"><span class="head"></span><span
+                                                        class="cont"></span></a>
+                                                <a href="#" data-theme="red"><span class="head"></span><span
+                                                        class="cont"></span></a>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                    <h6>Header Brand color</h6>
+                                    <ul class="list-unstyled">
+                                        <li class="theme-option">
+                                            <div class="theme-color logo-theme">
+                                                <a href="#" data-theme="logo-white"><span class="head"></span><span
+                                                        class="cont"></span></a>
+                                                <a href="#" data-theme="logo-dark"><span class="head"></span><span
+                                                        class="cont"></span></a>
+                                                <a href="#" data-theme="logo-blue"><span class="head"></span><span
+                                                        class="cont"></span></a>
+                                                <a href="#" data-theme="logo-indigo"><span class="head"></span><span
+                                                        class="cont"></span></a>
+                                                <a href="#" data-theme="logo-cyan"><span class="head"></span><span
+                                                        class="cont"></span></a>
+                                                <a href="#" data-theme="logo-green"><span class="head"></span><span
+                                                        class="cont"></span></a>
+                                                <a href="#" data-theme="logo-red"><span class="head"></span><span
+                                                        class="cont"></span></a>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                    <h6>Header color</h6>
+                                    <ul class="list-unstyled">
+                                        <li class="theme-option">
+                                            <div class="theme-color header-theme">
+                                                <a href="#" data-theme="header-white"><span class="head"></span><span
+                                                        class="cont"></span></a>
+                                                <a href="#" data-theme="header-dark"><span class="head"></span><span
+                                                        class="cont"></span></a>
+                                                <a href="#" data-theme="header-blue"><span class="head"></span><span
+                                                        class="cont"></span></a>
+                                                <a href="#" data-theme="header-indigo"><span class="head"></span><span
+                                                        class="cont"></span></a>
+                                                <a href="#" data-theme="header-cyan"><span class="head"></span><span
+                                                        class="cont"></span></a>
+                                                <a href="#" data-theme="header-green"><span class="head"></span><span
+                                                        class="cont"></span></a>
+                                                <a href="#" data-theme="header-red"><span class="head"></span><span
+                                                        class="cont"></span></a>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Start Setting Panel -->
+                        <div class="tab-pane chat-sidebar-settings animated slideInUp" id="quick_sidebar_tab_2">
+                            <div class="chat-sidebar-settings-list slimscroll-style">
+                                <div class="chat-header">
+                                    <h5 class="list-heading">Layout Settings</h5>
+                                </div>
+                                <div class="chatpane inner-content ">
+                                    <div class="settings-list">
+                                        <div class="setting-item">
+                                            <div class="setting-text">Sidebar Position</div>
+                                            <div class="setting-set">
+                                                <select
+                                                    class="sidebar-pos-option form-control input-inline input-sm input-small ">
+                                                    <option value="left" selected="selected">Left</option>
+                                                    <option value="right">Right</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="setting-item">
+                                            <div class="setting-text">Header</div>
+                                            <div class="setting-set">
+                                                <select
+                                                    class="page-header-option form-control input-inline input-sm input-small ">
+                                                    <option value="fixed" selected="selected">Fixed</option>
+                                                    <option value="default">Default</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="setting-item">
+                                            <div class="setting-text">Sidebar Menu </div>
+                                            <div class="setting-set">
+                                                <select
+                                                    class="sidebar-menu-option form-control input-inline input-sm input-small ">
+                                                    <option value="accordion" selected="selected">Accordion</option>
+                                                    <option value="hover">Hover</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="setting-item">
+                                            <div class="setting-text">Footer</div>
+                                            <div class="setting-set">
+                                                <select
+                                                    class="page-footer-option form-control input-inline input-sm input-small ">
+                                                    <option value="fixed">Fixed</option>
+                                                    <option value="default" selected="selected">Default</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="chat-header">
+                                        <h5 class="list-heading">Account Settings</h5>
+                                    </div>
+                                    <div class="settings-list">
+                                        <div class="setting-item">
+                                            <div class="setting-text">Notifications</div>
+                                            <div class="setting-set">
+                                                <div class="switch">
+                                                    <label class="mdl-switch mdl-js-switch mdl-js-ripple-effect"
+                                                        for="switch-1">
+                                                        <input type="checkbox" id="switch-1" class="mdl-switch__input"
+                                                            checked>
+                                                    </label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="setting-item">
+                                            <div class="setting-text">Show Online</div>
+                                            <div class="setting-set">
+                                                <div class="switch">
+                                                    <label class="mdl-switch mdl-js-switch mdl-js-ripple-effect"
+                                                        for="switch-7">
+                                                        <input type="checkbox" id="switch-7" class="mdl-switch__input"
+                                                            checked>
+                                                    </label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="setting-item">
+                                            <div class="setting-text">Status</div>
+                                            <div class="setting-set">
+                                                <div class="switch">
+                                                    <label class="mdl-switch mdl-js-switch mdl-js-ripple-effect"
+                                                        for="switch-2">
+                                                        <input type="checkbox" id="switch-2" class="mdl-switch__input"
+                                                            checked>
+                                                    </label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="setting-item">
+                                            <div class="setting-text">2 Steps Verification</div>
+                                            <div class="setting-set">
+                                                <div class="switch">
+                                                    <label class="mdl-switch mdl-js-switch mdl-js-ripple-effect"
+                                                        for="switch-3">
+                                                        <input type="checkbox" id="switch-3" class="mdl-switch__input"
+                                                            checked>
+                                                    </label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="chat-header">
+                                        <h5 class="list-heading">General Settings</h5>
+                                    </div>
+                                    <div class="settings-list">
+                                        <div class="setting-item">
+                                            <div class="setting-text">Location</div>
+                                            <div class="setting-set">
+                                                <div class="switch">
+                                                    <label class="mdl-switch mdl-js-switch mdl-js-ripple-effect"
+                                                        for="switch-4">
+                                                        <input type="checkbox" id="switch-4" class="mdl-switch__input"
+                                                            checked>
+                                                    </label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="setting-item">
+                                            <div class="setting-text">Save Histry</div>
+                                            <div class="setting-set">
+                                                <div class="switch">
+                                                    <label class="mdl-switch mdl-js-switch mdl-js-ripple-effect"
+                                                        for="switch-5">
+                                                        <input type="checkbox" id="switch-5" class="mdl-switch__input"
+                                                            checked>
+                                                    </label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="setting-item">
+                                            <div class="setting-text">Auto Updates</div>
+                                            <div class="setting-set">
+                                                <div class="switch">
+                                                    <label class="mdl-switch mdl-js-switch mdl-js-ripple-effect"
+                                                        for="switch-6">
+                                                        <input type="checkbox" id="switch-6" class="mdl-switch__input"
+                                                            checked>
+                                                    </label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- end chat sidebar -->
+
+        </div>
+        <!-- end page container -->
+
+        <!-- start footer -->
+        <div class="page-footer">
+            <div class="page-footer-inner">
+                THIETKEWEB365.VN cung cấp các dịch vụ chất lượng cao giá rẻ nhất thị trường, gồm: Thiết Kế Website, Hệ
+                sinh thái kỹ trị ERP 3 WIN, Thiết Kế Phần Mềm Theo Yêu Cầu, Thiết Kế Ứng Dụng Di Động và Các Dịch Vụ Bổ
+                Sung Hỗ Trợ khác. Hotline & Zalo: 0847 865 568
+            </div>
+        </div>
+        <!-- end footer -->
+    </div>
+
+
+    <!-- material -->
+    <script src="admin/public/theme/assets/plugins/material/material.min.js"></script>
+    <!-- animation -->
+    <script src="admin/public/theme/assets/js/pages/ui/animations.js"></script>
+    <!-- morris chart -->
+    <script src="admin/public/theme/assets/plugins/morris/morris.min.js"></script>
+    <script src="admin/public/theme/assets/plugins/morris/raphael-min.js"></script>
+
+    <!-- google map -->
+
+
+    <!-- end js include path -->
+
+
+
+
+
+    <script type="text/javascript">
+        window.addEventListener("DOMContentLoaded", (event) => {
+            console.log("DOM fully loaded and parsed");
+            checkAll();
+        });
+        function checkAll() {
+            $("#checkAll").click(function () {
+                var checkedStatus = this.checked;
+                $("input.checkItem").each(function () {
+                    this.checked = checkedStatus;
+                });
+            });
+        };
+    </script>
+    <script src="admin/public/theme/js/dark-light-theme.js"></script>
+</body>
+
+</html>

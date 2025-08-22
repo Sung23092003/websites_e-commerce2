@@ -1,0 +1,8 @@
+.thongso-box {
+  background: #f5f5f5;
+  border-radius: 6px;
+  padding: 15px;
+}
+.thongso-row input {
+  max-width: 200px;
+}
